@@ -308,7 +308,7 @@
                         "177755/SawEvent 177754/!ActiveDialogueEvent townbreakfast/DayOfWeek Fri Sat/Time 800 1200/DaysPlayed 113",
                         2
                     ],
-                    "Value": "{{ModID}}_SheriffBill? 4 19 2",
+                    "Value": "{{ModID}}_SheriffBill? 8 20 0",
                     "Delimiter": " "
                 }
             ]
