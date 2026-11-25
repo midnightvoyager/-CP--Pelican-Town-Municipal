@@ -106,11 +106,42 @@
             "FromFile": "Assets/NPCs/{{TargetPathOnly}}/{{TargetWithoutPath}}.png"
         },
         {
+            "LogName": "Bill Nose Overlays",
+            "Action": "EditImage",
+            "Target": "Characters/{{ModId}}_SheriffBill,Characters/{{ModID}}_SheriffBill_Spring,Characters/{{ModID}}_SheriffBill_Summer,Characters/{{ModId}}_SheriffBill_Winter,Characters/{{ModId}}_SheriffBill_Pride",
+            "PatchMode": "Overlay",
+            "FromFile": "Assets/NPCs/Characters/{{ModId}}_SheriffBillNose.png",
+            "When": {
+                "CharacterNoses": "Noses"
+            }
+        },
+        {
+            "LogName": "Bill Nose Overlay - Beach",
+            "Action": "EditImage",
+            "Target": "Characters/{{ModID}}_SheriffBill_Beach",
+            "PatchMode": "Overlay",
+            "FromFile": "Assets/NPCs/Characters/{{ModId}}_SheriffBill_BeachNose.png",
+            "When": {
+                "CharacterNoses": "Noses"
+            }
+        },
+        {
             "LogName": "Bill's Wizard Amulet Overlay",
             "Action": "EditImage",
             "Target": "Portraits/{{ModId}}_SheriffBill,Portraits/{{ModId}}_SheriffBill_Winter,Portraits/{{ModId}}_SheriffBill_Beach,Portraits/{{ModId}}_SheriffBill_Pride",
             "PatchMode": "Overlay",
             "FromFile": "Assets/NPCs/Portraits/{{TargetWithoutPath}}_Overlay.png",
+            "Update": "OnLocationChange",
+            "When": {
+                "HasFlag: hostPlayer |contains={{ModID}}_BillRivalHeartsFin": true
+            }
+        },
+        {
+            "LogName": "Bill's Wizard Amulet Overlay - Seasons",
+            "Action": "EditImage",
+            "Target": "Portraits/{{ModId}}_SheriffBill_Spring,Portraits/{{ModId}}_SheriffBill_Summer",
+            "PatchMode": "Overlay",
+            "FromFile": "Assets/NPCs/Portraits/{{ModId}}_SheriffBill_Overlay.png",
             "Update": "OnLocationChange",
             "When": {
                 "HasFlag: hostPlayer |contains={{ModID}}_BillRivalHeartsFin": true

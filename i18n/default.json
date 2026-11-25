@@ -2,6 +2,10 @@
     //SETTINGS
     "Config.SeasonalBill.name": "More Seasonal Bill",
     "Config.SeasonalBill.description": "Adds spring and summer variants to Bill. His default will be for fall and he already has Winter. Nothing more than a short sleeved uniform for both and a flower for spring.",
+    "Config.CharacterNoses.name": "Character Noses",
+    "Config.CharacterNoses.description": "Enable or disable character sprite noses, to match with things like Seasonal Cute Characters",
+    "Config.CharacterNoses.values.Noses": "Noses",
+    "Config.CharacterNoses.values.NoNoses": "No Noses",
     "Config.AutoRecolor.name": "External Recolor",
     "Config.AutoRecolor.description": "Exterior recolor. Defaults to automatic, based on your installed mods.",
     "Config.AutoRecolor.values.Automatic": "Automatic",
@@ -215,11 +219,19 @@
     "MV.Municipal.WheelchairUsers.1": "George",
     "MV.Municipal.WheelchairUsers.2": "George and Aurel",
     "MV.Municipal.WheelchairUsers.3": "George and Rosalie",
-    "MV.Municipal.WheelchairUsers.4": "George, Aurel, and Rosalie",
+    "MV.Municipal.WheelchairUsers.4": "George and Chase",
+    "MV.Municipal.WheelchairUsers.5": "George, Aurel, and Rosalie",
+    "MV.Municipal.WheelchairUsers.6": "George, Aurel, and Chase",
+    "MV.Municipal.WheelchairUsers.7": "George, Rosalie, and Chase",
+    "MV.Municipal.WheelchairUsers.8": "George, Aurel Rosalie, and Chase",
     "MV.Municipal.WheelchairUsersAppreciate.1": "George appreciates",
     "MV.Municipal.WheelchairUsersAppreciate.2": "George and Aurel appreciate",
     "MV.Municipal.WheelchairUsersAppreciate.3": "George and Rosalie appreciate",
-    "MV.Municipal.WheelchairUsersAppreciate.4": "George, Aurel, and Rosalie appreciate",
+    "MV.Municipal.WheelchairUsersAppreciate.4": "George and Chase appreciate",
+    "MV.Municipal.WheelchairUsersAppreciate.5": "George, Aurel, and Rosalie appreciate",
+    "MV.Municipal.WheelchairUsersAppreciate.6": "George, Aurel, and Chase appreciate",
+    "MV.Municipal.WheelchairUsersAppreciate.7": "George, Rosalie, and Chase appreciate",
+    "MV.Municipal.WheelchairUsersAppreciate.8": "George, Aurel Rosalie, and Chase appreciate",
     "MV.Municipal.ElliottSecondChance.true": "I'm glad Elliott didn't give up on his passion when it went bad the first time. I'd hate for a bad promo run to have killed that for 'im.",
     "MV.Municipal.ElliottSecondChance.false": "I'm glad Elliott followed his dream. Life ain't worth livin' if you never live for yourself even a little.",
     //ALICIA
@@ -526,7 +538,7 @@
     "MV.Municipal.Dialogue.AGE.2": "People talk about how Zinnia's just like her ma, but Gabe's sure got her mind for research.",
     "MV.Municipal.Dialogue.AGE.3": "Both Zinnia and Gabe put everything into what they do. [LocalizedText Strings/MV.Municipal:MarlonName] couldn't ask for more dedicated help.",
     //Wilford
-    "MV.Municipal.Dialogue.Wilford": "$query PLAYER_FRIENDSHIP_POINTS 1000#Glad Wilford's found someone to get on with 'round here. Hate to see anyone alone as he seemed.|Ain't sure if Wilford even wants any friends. Fella seems to turn prickly when anyone gets near.$3",
+    "MV.Municipal.Dialogue.Wilford": "$query PLAYER_FRIENDSHIP_POINTS Current Wilford 1000#Glad Wilford's found someone to get on with 'round here. Hate to see anyone alone as he seemed.|Ain't sure if Wilford even wants any friends. Fella seems to turn prickly when anyone gets near.$3",
     //Faust the Gravekeeper
     "MV.Municipal.Dialogue.Faust": "$query PLAYER_HAS_SEEN_EVENT Current 95790305#Elliott's been makin' friends with Faust, I hear.#$b#I know Elliott really likes him, but I think he took it as a challenge, too.$h|The gravekeeper seems like a ghost himself some days.#$b#I say hello when I pass, but that's about the most he'll talk. Guess he's shy.",
     //Darcy's Coffee Shop
@@ -937,7 +949,7 @@
     "MV.Municipal.CT.willyBoatRepaired": "You did good helpin' Willy out. He's so happy he could burst over his ship bein' in one piece again.$h",
     "MV.Municipal.CT.islandResortUnlocked": "A resort, huh? May have to check it out sometime. I don't mind a good afternoon at the beach.",
     "MV.Municipal.CT.leoMoved": "Poor kid. Least he had the parrots, but... Musta been awful hard out there, all alone.$s#$b#Means we'll have to do our best to help him goin' forward.",
-    "MV.Municipal.CT.adoptionLetter": "I heard you're gonna adopt! Don't let anyone say that kid isn't yours once you've got 'em.$h",
+    "MV.Municipal.CT.adoptionLetter": "I heard you're gonna adopt! Don't let anyone say that kid ain't yours once you've got 'em.$h",
     "MV.Municipal.CT.childArrive": "I'm damn happy for you, you know. It ain't for everyone, but for the people who want a kid, a kid's a real blessing.$h",
     "MV.Municipal.CT.CaughtLegend": "Willy's been goin' on and on about you catchin' a legend. You really made his day.$h",
     //DIALOGUE FOR MUNICIPAL CTs
@@ -1086,6 +1098,9 @@
     "MV.Municipal.CT.SiMorrisFriendly": "Think [LocalizedText Strings/MV.Municipal:MorrisName]'s finally loosened up a bit. Good to see [LocalizedText Strings/MV.Municipal:MorrisGenderHim] doin' well instead of burning [LocalizedText Strings/MV.Municipal:MorrisGenderHimself] out for a corporation.$h",
     //Downhill Project
     "MV.Municipal.CT.DH.Inauguration_Church": "The church's rebuilt at last! Took 'em long enough to care about it, but better late than never.",
+    //Bridunow Brothers
+    "MV.Municipal.CT.Bridunow.Chase": "Chase ain't even the first person I've met who was put in a wheelchair by Joja.$3#$b#The fines they get over it are so low they just consider it the cost of business.$3",
+    "MV.Municipal.CT.Bridunow.Daniel": "Glad Gus found a way to help out Daniel. I'd hate to see his business go under.",
     //Niki
     "MV.Municipal.CT.SVTNikiandSam": "Was worried the reporter'd be a muckraker, but she seems like a decent sort. Asks good questions.#$b#Heh, don't know what muck there'd be to rake on a farm other than the kind the cows leave anyway.$h",
     //Adventurer Abigail
@@ -1189,6 +1204,10 @@
     //Dead Boy Detectives
     "MV.Municipal.CT.NikoIntroduced": "Crystal seems a hell of a lot more cheerful lately. Always good to see people doin' better.",
     "MV.Municipal.CT.montyhearts10": "Monty's old landlady musta' been a piece of work. He seems happier now that he's moved in above Jenny's.",
+    //Simay
+    "MV.Municipal.CT.Simay": "You know, when I was young, we didn't have a good treatment for what Simay has. Took too much to get people to care about it, too.$3#$b#...Lost the first friends I made in Zuzu to it. Simay reminds me a lot of one of 'em.$3",
+    //Rahiel
+    "MV.Municipal.CT.Rahiel": "Never seen a fella as happy as Rahiel just to be outside. Where'd you dig him up?",
     //Birthday Conversation Topic and Game State Query
     "MV.Municipal.CT.PlayerBirthday": "Happy birthday! Thought you might like somethin' new to read. [SkillBook_0 SkillBook_1 SkillBook_2 SkillBook_3 SkillBook_4]$h",
     //Failed Quests Lose Friendship

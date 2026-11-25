@@ -326,7 +326,7 @@
                     "Operation": "Append",
                     "Target": [
                         "Fields",
-                        "AMIC.aurel.13/e AMIC.aurel.12/t 800 1800/f {{ModId}}_aurel 2500/n mermaidRevealTown",
+                        "AMIC.aurel.13/e AMIC.aurel.12/t 800 1800/f CaptainWolfe11.AurelNPC_aurel 2500/n mermaidRevealTown",
                         2
                     ],
                     "Value": "{{ModID}}_SheriffBill? 35 68 3",

@@ -196,6 +196,8 @@
                 "SiMorrisCC": "{{i18n:MV.Municipal.CT.SiMorrisCC}}",
                 "SiMorrisFriendly": "{{i18n:MV.Municipal.CT.SiMorrisFriendly}}",
                 "DH.Inauguration_Church": "{{i18n:MV.Municipal.CT.DH.Inauguration_Church}}",
+                "eventseen_9949": "{{i18n:MV.Municipal.CT.Bridunow.Chase}}",
+                "eventseen_9961": "{{i18n:MV.Municipal.CT.Bridunow.Daniel}}",
                 "SVTNikiandSam": "{{i18n:MV.Municipal.CT.SVTNikiandSam}}",
                 "AdvAbiFirstMine": "{{i18n:MV.Municipal.CT.AdvAbiFirstMine}}",
                 "eventSeen_7101": "{{i18n:MV.Municipal.CT.Maple}}",
@@ -273,6 +275,8 @@
                 "eventseen_MadDog.STW_Socrates_4Hearts": "{{i18n:MV.Municipal.CT.STW_Socrates_4Hearts}}",
                 "NikoIntroduced": "{{i18n:MV.Municipal.CT.NikoIntroduced}}",
                 "eventseen_handwrittenhello.dbda_montyhearts10": "{{i18n:MV.Municipal.CT.NikoIntroduced}}",
+                "eventseen_4455319": "{{i18n:MV.Municipal.CT.Simay}}",
+                "eventseen_Rahiel6Hearts2": "{{i18n:MV.Municipal.CT.Rahiel}}",
                 "boxosoup.birthday_birthday": "{{i18n:MV.Municipal.CT.PlayerBirthday}}",
                 "BarleyZP.FailedQuestsLoseFriendship_questFailed_id_MV.Municipal_SheriffBill": "{{i18n:MV.Municipal.CT.QuestFailed}}",
                 //Added Mod CTs

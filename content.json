@@ -7,6 +7,12 @@
             "Default": "true",
             "AllowBlank": false
         },
+        "CharacterNoses": {
+            "Description": "Enable or disable character sprite noses, to match with things like Seasonal Cute Characters",
+            "AllowValues": "Noses, NoNoses",
+            "Default": "Noses",
+            "AllowBlank": false
+        },
         "AutoRecolor": {
             "Description": "Exterior recolor. Defaults to automatic, based on your installed mods.",
             "AllowValues": "Automatic, Vanilla, Earthy, Starblue, Vibrant",
@@ -615,9 +621,43 @@
             "Name": "WheelchairUsers",
             "Value": "4",
             "When": {
+                "HasMod |contains=silver.BriduBros": true
+            }
+        },
+        {
+            "Name": "WheelchairUsers",
+            "Value": "5",
+            "When": {
                 "HasMod |contains=CaptainWolfe11.AurelNPC": true,
                 "HasMod |contains=stardewaly.rosalie": true,
                 "HasFlag: hostPlayer |contains=stardewaly.rosalie_RosalieWelcomeMailArrival": true
+            }
+        },
+        {
+            "Name": "WheelchairUsers",
+            "Value": "6",
+            "When": {
+                "HasMod |contains=CaptainWolfe11.AurelNPC": true,
+                "HasMod |contains=silver.BriduBros": true
+            }
+        },
+        {
+            "Name": "WheelchairUsers",
+            "Value": "7",
+            "When": {
+                "HasMod |contains=silver.BriduBros": true,
+                "HasMod |contains=stardewaly.rosalie": true,
+                "HasFlag: hostPlayer |contains=stardewaly.rosalie_RosalieWelcomeMailArrival": true
+            }
+        },
+        {
+            "Name": "WheelchairUsers",
+            "Value": "8",
+            "When": {
+                "HasMod |contains=CaptainWolfe11.AurelNPC": true,
+                "HasMod |contains=stardewaly.rosalie": true,
+                "HasFlag: hostPlayer |contains=stardewaly.rosalie_RosalieWelcomeMailArrival": true,
+                "HasMod |contains=silver.BriduBros": true
             }
         },
         {
