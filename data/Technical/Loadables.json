@@ -139,7 +139,7 @@
         {
             "LogName": "Bill's Wizard Amulet Overlay - Seasons",
             "Action": "EditImage",
-            "Target": "Portraits/{{ModId}}_SheriffBill_Spring,Portraits/{{ModId}}_SheriffBill_Summer",
+            "Target": "Portraits/{{ModId}}_SheriffBill_Spring",
             "PatchMode": "Overlay",
             "FromFile": "Assets/NPCs/Portraits/{{ModId}}_SheriffBill_Overlay.png",
             "Update": "OnLocationChange",
