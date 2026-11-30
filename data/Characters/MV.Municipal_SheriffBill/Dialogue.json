@@ -70,7 +70,8 @@
                 "married_Gabriel": "{{i18n:MV.Municipal.CT.married_MarlonNibling}}",
                 "married_Zinnia": "{{i18n:MV.Municipal.CT.married_MarlonNibling}}",
                 "eventSeen_53": "{{i18n:MV.Municipal.CT.LeahArtShow}}",
-                "eventSeen_1848481": "{{i18n:MV.Municipal.CT.ElliottReading}}",
+                "eventSeen_1848481": "{{i18n:MV.Municipal.CT.ElliottReading.false}}",
+                "Charnoodle101.ElliottSecondChance_08": "{{i18n:MV.Municipal.CT.ElliottReading.true}}",
                 "eventSeen_4081148": "{{i18n:MV.Municipal.CT.SamShow}}",
                 //Municipal CTs
                 "MV.SheriffGuild": "{{i18n:MV.Municipal.CT.SheriffGuild_Bill}}",
@@ -1383,6 +1384,22 @@
                 "Query: {{Random: {{Range: 1, 30}}|key=OldSamDO}} = 1": true,
                 "HasFlag: |contains=SheriffBill_OverrideSeenToday": false,
                 "HasMod: |contains=Kantrip.OlderSam": true,
+                "Hearts:{{ModID}}_SheriffBill": "{{Range: 4, 10}}"
+            }
+        },
+        {
+            "LogName": "Bill's Shiko Override",
+            "Action": "EditData",
+            "Update": "OnLocationChange",
+            "Target": "Characters/Dialogue/{{ModID}}_SheriffBill",
+            "Priority": "Late",
+            "Entries": {
+                "{{WeekDay}}": "{{i18n:MV.Municipal.Dialogue.Shiko}}#$action AddMail Current SheriffBill_OverrideSeenToday received"
+            },
+            "When": {
+                "Query: {{Random: {{Range: 1, 30}}|key=ShikoDO}} = 1": true,
+                "HasFlag: |contains=SheriffBill_OverrideSeenToday": false,
+                "HasMod: |contains=silver.ShikoTakahashiMale, silver.ShikoTakahashi": true,
                 "Hearts:{{ModID}}_SheriffBill": "{{Range: 4, 10}}"
             }
         },

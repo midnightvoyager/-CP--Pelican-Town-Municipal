@@ -605,6 +605,8 @@
     //Older Sam
     "MV.Municipal.Dialogue.OlderSam.1": "Can't be easy for Sam as an army kid, movin' around like that. Like your whole life can't grow roots.$3",
     "MV.Municipal.Dialogue.OlderSam.2": "$query PLAYER_HAS_MAIL Current Kantrip.OlderSam_Kent_Therapy#I get the feelin' Sam's dad was a sore subject even before this last deployment. But it seems like things are lookin up for 'em both.|I get the feelin' Sam's dad was a sore subject even before this last deployment.$3",
+    //Shiko/Male Shiko
+    "MV.Municipal.Dialogue.Shiko": "I know how Shiko feels sometimes. Can't say I miss the places I've lived, but there's some people there I miss.",
     //DSV Genderfluid Ras
     "MV.Municipal.Dialogue.GenderfluidRas": "Me an' Ras? All I know is it feels right, and that's all that matters. Sexuality ain't black an' white. People rarely are in general.",
     //Wheelchair Access, with or without Pelican Town Accessibility
