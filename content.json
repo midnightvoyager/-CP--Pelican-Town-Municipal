@@ -939,6 +939,14 @@
             }
         },
         {
+            "LogName": "Municipal Stardew Valley Reimagined 3 Map Patches",
+            "Action": "Include",
+            "FromFile": "Data/Technical/MapPatches-Reim.json",
+            "When": {
+                "HasMod": "DaisyNiko.SVR3"
+            }
+        },
+        {
             "LogName": "Municipal Feast of the Sun Patch",
             "Action": "Include",
             "FromFile": "Data/Technical/MapPatchesFotS.json",
@@ -983,7 +991,8 @@
             "Action": "Include",
             "FromFile": "Data/Technical/MapPatchesRamps.json",
             "When": {
-                "HasMod": "MV.PelicanTownAccessibility"
+                "HasMod": "MV.PelicanTownAccessibility",
+                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false
             }
         },
         {
@@ -1002,6 +1011,15 @@
             "When": {
                 "HasMod |contains=MV.PelicanTownAccessibility": true,
                 "HasMod |contains=heathinwillows.maplevaley": true
+            }
+        },
+        {
+            "LogName": "Municipal Accessibility Patch - Stardew Valley Reimagined 3",
+            "Action": "Include",
+            "FromFile": "Data/Technical/MapPatchesRamps-Reim.json",
+            "When": {
+                "HasMod |contains=MV.PelicanTownAccessibility": true,
+                "HasMod |contains=DaisyNiko.SVR3": true
             }
         },
         {

@@ -13,7 +13,7 @@
                 "Height": 17
             },
             "When": {
-                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, ricehit.SevenDeadlySinsCP, heathinwillows.maplevaley": false,
+                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, ricehit.SevenDeadlySinsCP, heathinwillows.maplevaley, DaisyNiko.SVR3": false,
                 "HasFlag |contains={{ModID}}_Municipal_Open": false
             },
             "Update": "OnLocationChange",
@@ -61,7 +61,7 @@
                 "Height": 17
             },
             "When": {
-                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, ricehit.SevenDeadlySinsCP, heathinwillows.maplevaley": false,
+                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, ricehit.SevenDeadlySinsCP, heathinwillows.maplevaley, DaisyNiko.SVR3": false,
                 "HasFlag |contains={{ModID}}_Municipal_Open": true
             },
             "Update": "OnLocationChange",
@@ -111,7 +111,7 @@
             "When": {
                 "HasMod |contains=FlashShifter.StardewValleyExpandedCP": true,
                 "HasFlag |contains={{ModID}}_Municipal_Open": false,
-                "HasMod |contains=ricehit.SevenDeadlySinsCP, heathinwillows.maplevaley, Peekaboo.TownFields": false
+                "HasMod |contains=ricehit.SevenDeadlySinsCP, heathinwillows.maplevaley, Peekaboo.TownFields, DaisyNiko.SVR3": false
             },
             "Update": "OnLocationChange",
             "Priority": "Late",
@@ -160,7 +160,7 @@
             "When": {
                 "HasMod |contains=FlashShifter.StardewValleyExpandedCP": true,
                 "HasFlag |contains={{ModID}}_Municipal_Open": true,
-                "HasMod |contains=ricehit.SevenDeadlySinsCP, heathinwillows.maplevaley, Peekaboo.TownFields": false
+                "HasMod |contains=ricehit.SevenDeadlySinsCP, heathinwillows.maplevaley, Peekaboo.TownFields, DaisyNiko.SVR3": false
             },
             "Update": "OnLocationChange",
             "Priority": "Late",
@@ -208,7 +208,7 @@
             },
             "When": {
                 "HasMod |contains=FlashShifter.StardewValleyExpandedCP": true,
-                "HasMod |contains=ricehit.SevenDeadlySinsCP, Peekaboo.TownFields": false
+                "HasMod |contains=ricehit.SevenDeadlySinsCP, Peekaboo.TownFields, DaisyNiko.SVR3": false
             },
             "Update": "OnLocationChange",
             "Priority": "Late"
@@ -226,7 +226,7 @@
                 "Height": 20
             },
             "When": {
-                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields": false,
+                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, DaisyNiko.SVR3": false,
                 "HasFlag |contains={{ModID}}_Municipal_Open": false,
                 "HasMod |contains=ricehit.SevenDeadlySinsCP": true
             },
@@ -275,7 +275,7 @@
                 "Height": 20
             },
             "When": {
-                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields": false,
+                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, DaisyNiko.SVR3": false,
                 "HasFlag |contains={{ModID}}_Municipal_Open": true,
                 "HasMod |contains=ricehit.SevenDeadlySinsCP": true
             },
@@ -358,7 +358,7 @@
             "When": {
                 "HasMod |contains=FlashShifter.StardewValleyExpandedCP": true,
                 "HasFlag |contains={{ModID}}_Municipal_Open": false,
-                "HasMod |contains=Peekaboo.TownFields": false,
+                "HasMod |contains=Peekaboo.TownFields, DaisyNiko.SVR3": false,
                 "HasMod |contains=ricehit.SevenDeadlySinsCP": true
             },
             "Update": "OnLocationChange",
@@ -409,7 +409,7 @@
                 "HasMod |contains=FlashShifter.StardewValleyExpandedCP": true,
                 "HasFlag |contains={{ModID}}_Municipal_Open": true,
                 "HasMod |contains=ricehit.SevenDeadlySinsCP": true,
-                "HasMod |contains=Peekaboo.TownFields": false
+                "HasMod |contains=Peekaboo.TownFields, DaisyNiko.SVR3": false
             },
             "Update": "OnLocationChange",
             "Priority": "Late + 1",
@@ -457,7 +457,7 @@
             },
             "When": {
                 "HasMod |contains=FlashShifter.StardewValleyExpandedCP": true,
-                "HasMod |contains=Peekaboo.TownFields": false,
+                "HasMod |contains=Peekaboo.TownFields, DaisyNiko.SVR3": false,
                 "HasMod |contains=ricehit.SevenDeadlySinsCP": true
             },
             "Update": "OnLocationChange",
@@ -515,7 +515,7 @@
                 "Height": 17
             },
             "When": {
-                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, heathinwillows.maplevaley": false
+                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false
             },
             "Priority": "Late"
         },
@@ -531,7 +531,7 @@
                 "Height": 17
             },
             "When": {
-                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, heathinwillows.maplevaley": false
+                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false
             },
             "Priority": "Late"
         },
@@ -547,7 +547,7 @@
                 "Height": 17
             },
             "When": {
-                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, heathinwillows.maplevaley": false
+                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false
             },
             "Priority": "Late"
         },
@@ -563,7 +563,7 @@
                 "Height": 17
             },
             "When": {
-                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, heathinwillows.maplevaley": false
+                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false
             },
             "Priority": "Late"
         },
@@ -579,7 +579,7 @@
                 "Height": 17
             },
             "When": {
-                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, heathinwillows.maplevaley": false
+                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false
             },
             "Priority": "Late"
         },
@@ -595,7 +595,7 @@
                 "Height": 17
             },
             "When": {
-                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, heathinwillows.maplevaley": false
+                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false
             },
             "Priority": "Late"
         },
@@ -611,7 +611,7 @@
                 "Height": 17
             },
             "When": {
-                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, heathinwillows.maplevaley": false
+                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false
             },
             "Priority": "Late"
         },
@@ -627,7 +627,7 @@
                 "Height": 17
             },
             "When": {
-                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, heathinwillows.maplevaley": false
+                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false
             },
             "Priority": "Late"
         },
@@ -644,7 +644,7 @@
                 "Height": 17
             },
             "When": {
-                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, heathinwillows.maplevaley": false,
+                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false,
                 "HasMod |contains=Rafseazz.RidgesideVillage": true,
                 "Rafseazz.RidgesideVillage/ExpandedFestivalMaps": true
             },
@@ -662,7 +662,7 @@
                 "Height": 17
             },
             "When": {
-                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, heathinwillows.maplevaley": false,
+                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false,
                 "HasMod |contains=Rafseazz.RidgesideVillage": true,
                 "Rafseazz.RidgesideVillage/ExpandedFestivalMaps": true
             },
@@ -680,7 +680,7 @@
                 "Height": 17
             },
             "When": {
-                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, heathinwillows.maplevaley": false,
+                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false,
                 "HasMod |contains=Rafseazz.RidgesideVillage": true,
                 "Rafseazz.RidgesideVillage/ExpandedFestivalMaps": true
             },
@@ -698,7 +698,7 @@
                 "Height": 17
             },
             "When": {
-                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, heathinwillows.maplevaley": false,
+                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false,
                 "HasMod |contains=Rafseazz.RidgesideVillage": true,
                 "Rafseazz.RidgesideVillage/ExpandedFestivalMaps": true
             },
@@ -717,7 +717,7 @@
                 "Height": 5
             },
             "When": {
-                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, heathinwillows.maplevaley": false,
+                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false,
                 "HasMod |contains=Rafseazz.RidgesideVillage": true,
                 "Rafseazz.RidgesideVillage/ExpandedFestivalMaps": true
             },
@@ -735,7 +735,7 @@
                 "Height": 17
             },
             "When": {
-                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, heathinwillows.maplevaley": false,
+                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false,
                 "HasMod |contains=Rafseazz.RidgesideVillage": true,
                 "Rafseazz.RidgesideVillage/ExpandedFestivalMaps": true
             },
@@ -753,7 +753,7 @@
                 "Height": 17
             },
             "When": {
-                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, heathinwillows.maplevaley": false,
+                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false,
                 "HasMod |contains=Rafseazz.RidgesideVillage": true,
                 "Rafseazz.RidgesideVillage/ExpandedFestivalMaps": true
             },
@@ -790,7 +790,7 @@
             },
             "When": {
                 "HasMod |contains=FlashShifter.StardewValleyExpandedCP": true,
-                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley": false
+                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false
             },
             "Priority": "Late"
         },
@@ -807,7 +807,7 @@
             },
             "When": {
                 "HasMod |contains=FlashShifter.StardewValleyExpandedCP": true,
-                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley": false
+                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false
             },
             "Priority": "Late"
         },
@@ -824,7 +824,7 @@
             },
             "When": {
                 "HasMod |contains=FlashShifter.StardewValleyExpandedCP": true,
-                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley": false
+                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false
             },
             "Priority": "Late"
         },
@@ -841,7 +841,7 @@
             },
             "When": {
                 "HasMod |contains=FlashShifter.StardewValleyExpandedCP": true,
-                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley": false
+                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false
             },
             "Priority": "Late"
         },
@@ -858,7 +858,7 @@
             },
             "When": {
                 "HasMod |contains=FlashShifter.StardewValleyExpandedCP": true,
-                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley": false,
+                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false,
                 "Year": "1, 5, 9, 13, 17, 21, 25,  29, 33, 37, 41, 45, 49, 53, 56, 59, 63, 67, 71, 75, 79, 83, 87, 91, 95, 99"
             },
             "Priority": "Late"
@@ -876,7 +876,7 @@
             },
             "When": {
                 "HasMod |contains=FlashShifter.StardewValleyExpandedCP": true,
-                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley": false
+                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false
             },
             "Priority": "Late"
         },
@@ -893,7 +893,7 @@
             },
             "When": {
                 "HasMod |contains=FlashShifter.StardewValleyExpandedCP": true,
-                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley": false,
+                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false,
                 "Year": "3, 7, 11, 15, 19, 23, 27, 31, 35, 39, 43, 47, 51, 55, 57, 61, 65, 69, 73, 77, 81, 85, 89, 93, 97"
             },
             "Priority": "Late"
@@ -911,7 +911,7 @@
             },
             "When": {
                 "HasMod |contains=FlashShifter.StardewValleyExpandedCP": true,
-                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley": false
+                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false
             },
             "Priority": "Late"
         },
@@ -928,7 +928,7 @@
             },
             "When": {
                 "HasMod |contains=FlashShifter.StardewValleyExpandedCP": true,
-                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley": false
+                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false
             },
             "Priority": "Late"
         },
@@ -947,7 +947,7 @@
             "When": {
                 "HasMod |contains=FlashShifter.StardewValleyExpandedCP": true,
                 "HasMod |contains=Rafseazz.RidgesideVillage": true,
-                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley": false,
+                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false,
                 "Rafseazz.RidgesideVillage/ExpandedFestivalMaps": true
             },
             "Priority": "Late"
@@ -966,7 +966,7 @@
             "When": {
                 "HasMod |contains=FlashShifter.StardewValleyExpandedCP": true,
                 "HasMod |contains=Rafseazz.RidgesideVillage": true,
-                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley": false,
+                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false,
                 "Rafseazz.RidgesideVillage/ExpandedFestivalMaps": true
             },
             "Priority": "Late"
@@ -985,7 +985,7 @@
             "When": {
                 "HasMod |contains=FlashShifter.StardewValleyExpandedCP": true,
                 "HasMod |contains=Rafseazz.RidgesideVillage": true,
-                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley": false,
+                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false,
                 "Rafseazz.RidgesideVillage/ExpandedFestivalMaps": true
             },
             "Priority": "Late"
@@ -1005,7 +1005,7 @@
             "When": {
                 "HasMod |contains=FlashShifter.StardewValleyExpandedCP": true,
                 "HasMod |contains=Rafseazz.RidgesideVillage": true,
-                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley": false,
+                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false,
                 "Rafseazz.RidgesideVillage/ExpandedFestivalMaps": true
             },
             "Priority": "Late"
@@ -1024,7 +1024,7 @@
             "When": {
                 "HasMod |contains=FlashShifter.StardewValleyExpandedCP": true,
                 "HasMod |contains=Rafseazz.RidgesideVillage": true,
-                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley": false,
+                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false,
                 "Rafseazz.RidgesideVillage/ExpandedFestivalMaps": true
             },
             "Priority": "Late"
@@ -1043,7 +1043,7 @@
             "When": {
                 "HasMod |contains=FlashShifter.StardewValleyExpandedCP": true,
                 "HasMod |contains=Rafseazz.RidgesideVillage": true,
-                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley": false,
+                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false,
                 "Rafseazz.RidgesideVillage/ExpandedFestivalMaps": true
             },
             "Priority": "Late"
@@ -1062,7 +1062,7 @@
             "When": {
                 "HasMod |contains=FlashShifter.StardewValleyExpandedCP": true,
                 "HasMod |contains=Rafseazz.RidgesideVillage": true,
-                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley": false,
+                "HasMod |contains=Peekaboo.TownFields, heathinwillows.maplevaley, DaisyNiko.SVR3": false,
                 "Rafseazz.RidgesideVillage/ExpandedFestivalMaps": true
             },
             "Priority": "Late"
@@ -1568,23 +1568,6 @@
                 "HasMod |contains=AtlasV.PavedValley": true
             },
             "Priority": "Late + 1"
-        },
-        {
-            "LogName": "Chase Compatibility",
-            "Action": "EditMap",
-            "Target": "Maps/Town",
-            "FromFile": "Assets/Maps/MunicipalChase.tmx",
-            "ToArea": {
-                "X": 21,
-                "Y": 39,
-                "Width": 2,
-                "Height": 10
-            },
-            "When": {
-                "HasMod |contains=Bridunow.ChaseNPC": true,
-                "HasMod |contains=MV.PelicanTownAccessibility": false
-            },
-            "Priority": "Late"
         },
         {
             "LogName": "Nicer Sewer Compatibility",
@@ -2723,6 +2706,7 @@
             },
             "When": {
                 "HasMod |contains=kcspace.StarCrossed": true,
+                "HasSeenEvent": "SebastianAbigailWedding",
                 "HasFlag |contains={{ModID}}_Municipal_Open": true,
                 "FireSafety": true
             },
