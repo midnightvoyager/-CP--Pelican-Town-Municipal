@@ -15,6 +15,21 @@
             "Entries": {
                 "{{ModID}}_HushPuppies": "-5 1 -6 1 246 1 270 1/25 5/{{ModID}}_HushPuppies/f {{ModID}}_SheriffBill 3/",
                 "{{ModID}}_BiscuitandGravy": "-6 1 246 2/25 5/{{ModID}}_BiscuitandGravy/f {{ModID}}_SheriffBill 7/"
+            },
+            "When": {
+                "HasMod: |contains=Huskyn1nja.TimberFalls": false
+            }
+        },
+        {
+            "LogName": "Municipal Cooking Recipes - Timberline",
+            "Action": "EditData",
+            "Target": "Data/CookingRecipes",
+            "Entries": {
+                "{{ModID}}_HushPuppies": "-5 1 -6 1 246 1 270 1/25 5/{{ModID}}_HushPuppies/f {{ModID}}_SheriffBill 3/",
+                "{{ModID}}_BiscuitandGravy": "Huskyn1nja.TimberFalls_ButtermilkBiscuits 1 Huskyn1nja.TimberFalls_Pepper 1 -6 1 246 1/25 5/{{ModID}}_BiscuitandGravy/f {{ModID}}_SheriffBill 7/"
+            },
+            "When": {
+                "HasMod: |contains=Huskyn1nja.TimberFalls": true
             }
         }
     ]

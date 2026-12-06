@@ -1404,6 +1404,22 @@
             }
         },
         {
+            "LogName": "Bill's Timberline Falls Override",
+            "Action": "EditData",
+            "Update": "OnLocationChange",
+            "Target": "Characters/Dialogue/{{ModID}}_SheriffBill",
+            "Priority": "Late",
+            "Entries": {
+                "{{WeekDay}}": "{{i18n:MV.Municipal.Dialogue.TF.{{Random:{{Range: 1, 3}}}}}}#$action AddMail Current SheriffBill_OverrideSeenToday received"
+            },
+            "When": {
+                "Query: {{Random: {{Range: 1, 30}}|key=TFDO}} = 1": true,
+                "HasFlag: |contains=SheriffBill_OverrideSeenToday": false,
+                "HasMod: |contains=Huskyn1nja.TimberFalls": true,
+                "Hearts:{{ModID}}_SheriffBill": "{{Range: 4, 10}}"
+            }
+        },
+        {
             "LogName": "Bill's Joja Movie Theater and Super Jojamart Override",
             "Action": "EditData",
             "Update": "OnLocationChange",

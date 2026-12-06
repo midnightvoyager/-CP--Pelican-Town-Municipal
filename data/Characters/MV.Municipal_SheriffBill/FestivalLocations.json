@@ -1150,7 +1150,7 @@
                         "Entries",
                         "Set-Up_additionalCharacters"
                     ],
-                    "Value": "{{ModID}}_SheriffBill 19 73 1/Wizard 19 72 1",
+                    "Value": "{{ModID}}_SheriffBill 20 74 1/Wizard 20 75 1",
                     "Delimiter": "/"
                 },
                 {
@@ -1159,7 +1159,7 @@
                         "Entries",
                         "MainEvent_additionalCharacters"
                     ],
-                    "Value": "{{ModID}}_SheriffBill 19 73 1/Wizard 19 72 1",
+                    "Value": "{{ModID}}_SheriffBill 20 74 1/Wizard 20 75 1",
                     "Delimiter": "/"
                 }
             ],
@@ -1181,7 +1181,7 @@
                         "Entries",
                         "Set-Up_additionalCharacters_y2"
                     ],
-                    "Value": "{{ModID}}_SheriffBill 20 73 1/Wizard 20 74 1",
+                    "Value": "{{ModID}}_SheriffBill 20 74 1/Wizard 20 75 1",
                     "Delimiter": "/"
                 },
                 {
@@ -1190,7 +1190,7 @@
                         "Entries",
                         "MainEvent_additionalCharacters_y2"
                     ],
-                    "Value": "{{ModID}}_SheriffBill 20 73 1/Wizard 20 74 1",
+                    "Value": "{{ModID}}_SheriffBill 20 74 1/Wizard 20 75 1",
                     "Delimiter": "/"
                 }
             ],
