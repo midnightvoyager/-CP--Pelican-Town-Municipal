@@ -114,7 +114,7 @@
                         "Y": 2
                     },
                     "Layer": "Front",
-                    "SetProperties": null
+                    "Remove": true
                 }
             ],
             "When": {
@@ -221,51 +221,13 @@
             "FromFile": "Assets/Maps/FireSafety-WallB2.tmx",
             "PatchMode": "Overlay",
             "ToArea": {
-                "X": 15,
-                "Y": 12,
+                "X": 11,
+                "Y": 11,
                 "Width": 1,
                 "Height": 2
             },
             "When": {
                 "Spiderbuttons.CMCT/Config: Lou.PretInt, Hospital Interior": true,
-                "HasFlag |contains={{ModID}}_Municipal_Open": true,
-                "FireSafety": true
-            },
-            "Priority": "Late + 1"
-        },
-        {
-            "LogName": "Municipal Fire Safety Map Patch - Haley and Emily's",
-            "Action": "EditMap",
-            "Target": "Maps/HaleyHouse",
-            "FromFile": "Assets/Maps/FireSafety-WallB2.tmx",
-            "PatchMode": "Overlay",
-            "ToArea": {
-                "X": 15,
-                "Y": 13,
-                "Width": 1,
-                "Height": 2
-            },
-            "When": {
-                "Spiderbuttons.CMCT/Config: Lou.PretInt, Haley's House": false,
-                "HasFlag |contains={{ModID}}_Municipal_Open": true,
-                "FireSafety": true
-            },
-            "Priority": "Late + 1"
-        },
-        {
-            "LogName": "Municipal Fire Safety Map Patch - Haley and Emily's - Prettier Interiors",
-            "Action": "EditMap",
-            "Target": "Maps/HaleyHouse",
-            "FromFile": "Assets/Maps/FireSafety-WallB2.tmx",
-            "PatchMode": "Overlay",
-            "ToArea": {
-                "X": 12,
-                "Y": 13,
-                "Width": 1,
-                "Height": 2
-            },
-            "When": {
-                "Spiderbuttons.CMCT/Config: Lou.PretInt, Haley's House": true,
                 "HasFlag |contains={{ModID}}_Municipal_Open": true,
                 "FireSafety": true
             },
@@ -347,7 +309,7 @@
                         "Y": 5
                     },
                     "Layer": "Front",
-                    "SetProperties": null
+                    "Remove": true
                 }
             ],
             "When": {
@@ -396,7 +358,7 @@
                         "Y": 1
                     },
                     "Layer": "Front",
-                    "SetProperties": null
+                    "Remove": true
                 },
                 {
                     "Position": {
@@ -404,7 +366,7 @@
                         "Y": 2
                     },
                     "Layer": "Front",
-                    "SetProperties": null
+                    "Remove": true
                 },
                 {
                     "Position": {
@@ -412,7 +374,7 @@
                         "Y": 3
                     },
                     "Layer": "Buildings1",
-                    "SetProperties": null
+                    "Remove": true
                 }
             ],
             "When": {
@@ -494,7 +456,7 @@
                 "Height": 2
             },
             "When": {
-                "Spiderbuttons.CMCT/Config: Lou.PretInt, Abigail's House": true,
+                "Spiderbuttons.CMCT/Config: Lou.PretInt, Abigail's House": false,
                 "HasFlag |contains={{ModID}}_Municipal_Open": true,
                 "FireSafety": true
             },
@@ -519,7 +481,7 @@
                         "Y": 1
                     },
                     "Layer": "Buildings1",
-                    "SetProperties": null
+                    "Remove": true
                 },
                 {
                     "Position": {
@@ -527,7 +489,7 @@
                         "Y": 2
                     },
                     "Layer": "Buildings1",
-                    "SetProperties": null
+                    "Remove": true
                 },
                 {
                     "Position": {
@@ -535,7 +497,7 @@
                         "Y": 3
                     },
                     "Layer": "Buildings1",
-                    "SetProperties": null
+                    "Remove": true
                 }
             ],
             "When": {

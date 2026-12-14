@@ -47,8 +47,8 @@
             "FromFile": "Assets/Maps/FireSafety-WallB2.tmx",
             "PatchMode": "Overlay",
             "ToArea": {
-                "X": 15,
-                "Y": 12,
+                "X": 11,
+                "Y": 11,
                 "Width": 1,
                 "Height": 2
             },

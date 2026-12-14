@@ -19,7 +19,7 @@
                 "HasFlag |contains={{ModID}}_Municipal_Open": true,
                 "FireSafety": true
             },
-            "Priority": "Late + 1"
+            "Priority": "Late + 20"
         },
         {
             "LogName": "Municipal Fire Safety Map Patch - Hospital - Alchemistry",
