@@ -578,7 +578,7 @@
             "Name": "WizardApprentice",
             "Value": "2",
             "When": {
-                "HasMod |contains=starfyzz.ivaraswolfgang, Aviroen.SBCP": true,
+                "HasMod |contains=starfyzz.ivaraswolfgang, Aviroen.SBCP, StrojvedouciDenis.Eleanor": true,
                 "HasMod |contains=FlashShifter.StardewValleyExpandedCP": false
             }
         },
@@ -864,9 +864,27 @@
             "Action": "Include",
             "FromFile": "Data/Technical/MapPatchesLUTI.json",
             "When": {
-                "HasMod |contains=FlashShifter.StardewValleyExpandedCP": false,
                 "HasMod |contains=uglynt.town.interiors": true,
-                "HasMod |contains=Morghoula.AlchemistryCP": false
+                "HasMod |contains=Lou.PretInt, FlashShifter.StardewValleyExpandedCP": false
+            }
+        },
+        {
+            "LogName": "Prettier Interiors Compatibility",
+            "Action": "Include",
+            "FromFile": "Data/Technical/MapPatchesPI.json",
+            "When": {
+                "HasMod |contains=Lou.PretInt": true,
+                "HasMod |contains=uglynt.town.interiors, FlashShifter.StardewValleyExpandedCP": false
+            }
+        },
+        {
+            "LogName": "Less Ugly Town Interiors + Prettier Interiors Compatibility",
+            "Action": "Include",
+            "FromFile": "Data/Technical/MapPatchesLUTIPI.json",
+            "When": {
+                "HasMod |contains=uglynt.town.interiors": true,
+                "HasMod |contains=Lou.PretInt": true,
+                "HasMod |contains=FlashShifter.StardewValleyExpandedCP": false
             }
         },
         {
@@ -874,7 +892,7 @@
             "Action": "Include",
             "FromFile": "Data/Technical/MapPatchesAlch.json",
             "When": {
-                "HasMod |contains=uglynt.town.interiors": false,
+                "HasMod |contains=uglynt.town.interiors, Lou.PretInt": false,
                 "HasMod |contains=Morghoula.AlchemistryCP": true
             }
         },
@@ -883,8 +901,29 @@
             "Action": "Include",
             "FromFile": "Data/Technical/MapPatchesAlchLUTI.json",
             "When": {
+                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, Lou.PretInt": false,
+                "HasMod |contains=uglynt.town.interiors": true,
+                "HasMod |contains=Morghoula.AlchemistryCP": true
+            }
+        },
+        {
+            "LogName": "Prettier Interiors + Alchemistry Compatibility",
+            "Action": "Include",
+            "FromFile": "Data/Technical/MapPatchesAlchPI.json",
+            "When": {
+                "HasMod |contains=FlashShifter.StardewValleyExpandedCP, uglynt.town.interiors": false,
+                "HasMod |contains=Lou.PretInt": true,
+                "HasMod |contains=Morghoula.AlchemistryCP": true
+            }
+        },
+        {
+            "LogName": "Prettier Interiors + Alchemistry Compatibility",
+            "Action": "Include",
+            "FromFile": "Data/Technical/MapPatchesAlchLUTIPI.json",
+            "When": {
                 "HasMod |contains=FlashShifter.StardewValleyExpandedCP": false,
                 "HasMod |contains=uglynt.town.interiors": true,
+                "HasMod |contains=Lou.PretInt": true,
                 "HasMod |contains=Morghoula.AlchemistryCP": true
             }
         },

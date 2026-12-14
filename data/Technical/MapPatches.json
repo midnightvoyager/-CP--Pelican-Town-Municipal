@@ -1768,7 +1768,7 @@
                 "HasFlag |contains={{ModID}}_Municipal_Open": true,
                 "FireSafety": true
             },
-            "Priority": "Late + 1"
+            "Priority": "Late + 20"
         },
         {
             "LogName": "Municipal Fire Safety Map Patch - Archaeology House - Desk",
@@ -1784,6 +1784,7 @@
             },
             "When": {
                 "HasFlag |contains={{ModID}}_Municipal_Open": true,
+                "HasMod |contains=Lou.PretInt": false,
                 "FireSafety": true
             },
             "Priority": "Late + 1"
@@ -1802,6 +1803,7 @@
             },
             "When": {
                 "HasMod |contains=FlashShifter.StardewValleyExpandedCP": false,
+                "HasMod |contains=Lou.PretInt": false,
                 "HasFlag |contains={{ModID}}_Municipal_Open": true,
                 "FireSafety": true
             },
@@ -1913,8 +1915,7 @@
                 "Height": 1
             },
             "When": {
-                "HasMod |contains=uglynt.town.interiors": false,
-                "HasMod |contains=uglynt.elliott.home": false,
+                "HasMod |contains=uglynt.town.interiors, uglynt.elliott.home": false,
                 "HasSeenEvent |contains=ElliottPennyWedding": false,
                 "HasFlag |contains={{ModID}}_Municipal_Open": true,
                 "FireSafety": true
@@ -1999,6 +2000,7 @@
             },
             "When": {
                 "HasFlag |contains={{ModID}}_Municipal_Open": true,
+                "HasMod |contains=Lou.PretInt": false,
                 "FireSafety": true
             },
             "Priority": "Late + 1"
@@ -2016,8 +2018,7 @@
                 "Height": 2
             },
             "When": {
-                "HasMod |contains=uglynt.town.interiors": false,
-                "HasMod |contains=uglynt.haley.home": false,
+                "HasMod |contains=uglynt.town.interiors, uglynt.haley.home": false,
                 "HasFlag |contains={{ModID}}_Municipal_Open": true,
                 "FireSafety": true
             },
@@ -2056,6 +2057,7 @@
             },
             "When": {
                 "HasMod |contains=FlashShifter.StardewValleyExpandedCP": false,
+                "HasMod |contains=Lou.PretInt": false,
                 "HasSeenEvent |contains=HarveyMaruHouseUpgrade": false,
                 "HasFlag |contains={{ModID}}_Municipal_Open": true,
                 "FireSafety": true
@@ -2076,6 +2078,7 @@
             },
             "When": {
                 "HasMod |contains=FlashShifter.StardewValleyExpandedCP": true,
+                "HasMod |contains=Lou.PretInt": false,
                 "HasSeenEvent |contains=HarveyMaruHouseUpgrade": false,
                 "HasFlag |contains={{ModID}}_Municipal_Open": true,
                 "FireSafety": true
@@ -2096,8 +2099,7 @@
             },
             "When": {
                 "HasMod |contains=FlashShifter.StardewValleyExpandedCP": false,
-                "HasMod |contains=Morghoula.AlchemistryCP": false,
-                "HasMod |contains=uglynt.town.interiors": false,
+                "HasMod |contains=Morghoula.AlchemistryCP, uglynt.town.interiors, Lou.PretInt": false,
                 "HasFlag |contains={{ModID}}_Municipal_Open": true,
                 "FireSafety": true
             },
@@ -2117,9 +2119,7 @@
             },
             "When": {
                 "HasMod |contains=FlashShifter.StardewValleyExpandedCP": true,
-                "HasMod |contains=Morghoula.AlchemistryCP": false,
-                "HasMod |contains=uglynt.town.interiors": false,
-                "HasMod |contains=uglynt.hospital": false,
+                "HasMod |contains=Morghoula.AlchemistryCP, uglynt.town.interiors, uglynt.hospital, Lou.PretInt": false,
                 "HasFlag |contains={{ModID}}_Municipal_Open": true,
                 "FireSafety": true
             },
@@ -2149,7 +2149,7 @@
             ],
             "When": {
                 "HasMod |contains=FlashShifter.StardewValleyExpandedCP": false,
-                "HasMod |contains=Morghoula.AlchemistryCP": false,
+                "HasMod |contains=Morghoula.AlchemistryCP, Lou.PretInt": false,
                 "HasMod |contains=uglynt.hospital": true,
                 "HasFlag |contains={{ModID}}_Municipal_Open": true,
                 "FireSafety": true
@@ -2169,7 +2169,7 @@
                 "Height": 2
             },
             "When": {
-                "HasMod |contains=uglynt.town.interiors": false,
+                "HasMod |contains=uglynt.town.interiors, Lou.PretInt": false,
                 "HasFlag |contains={{ModID}}_Municipal_Open": true,
                 "FireSafety": true
             },
@@ -2207,6 +2207,7 @@
                 "Height": 2
             },
             "When": {
+                "HasMod |contains=Lou.PretInt": false,
                 "HasFlag |contains={{ModID}}_Municipal_Open": true,
                 "FireSafety": true
             },
@@ -2243,6 +2244,7 @@
                 "Height": 2
             },
             "When": {
+                "HasMod |contains=Lou.PretInt": false,
                 "HasFlag: hostPlayer | contains=EmuEngine.MayorModCP_ElectedAsMayor": false,
                 "HasFlag |contains={{ModID}}_Municipal_Open": true,
                 "FireSafety": true
@@ -2316,8 +2318,7 @@
                 "Height": 2
             },
             "When": {
-                "HasMod |contains=uglynt.town.interiors": false,
-                "HasMod |contains=uglynt.jodi.home": false,
+                "HasMod |contains=uglynt.town.interiors, uglynt.jodi.home": false,
                 "HasFlag |contains={{ModID}}_Municipal_Open": true,
                 "FireSafety": true
             },
@@ -2383,8 +2384,7 @@
                 "Height": 1
             },
             "When": {
-                "HasMod |contains=uglynt.robin.home": false,
-                "HasMod |contains=uglynt.town.interiors": false,
+                "HasMod |contains=uglynt.robin.home, uglynt.town.interiors, Lou.PretInt": false,
                 "HasFlag |contains={{ModID}}_Municipal_Open": true,
                 "FireSafety": true
             },
@@ -2403,6 +2403,7 @@
                 "Height": 1
             },
             "When": {
+                "HasMod |contains=Lou.PretInt": false,
                 "HasMod |contains=uglynt.robin.home": true,
                 "HasFlag |contains={{ModID}}_Municipal_Open": true,
                 "FireSafety": true
@@ -2440,6 +2441,7 @@
                 "Height": 2
             },
             "When": {
+                "HasMod |contains=Lou.PretInt": false,
                 "HasFlag |contains={{ModID}}_Municipal_Open": true,
                 "FireSafety": true
             },
@@ -2476,24 +2478,7 @@
                 "Height": 2
             },
             "When": {
-                "HasFlag |contains={{ModID}}_Municipal_Open": true,
-                "FireSafety": true
-            },
-            "Priority": "Late + 1"
-        },
-        {
-            "LogName": "Municipal Fire Safety Map Patch - Trailer Upgrade",
-            "Action": "EditMap",
-            "Target": "Maps/Trailer_Big",
-            "FromFile": "Assets/Maps/FireSafety-FloorB.tmx",
-            "PatchMode": "Overlay",
-            "ToArea": {
-                "X": 20,
-                "Y": 13,
-                "Width": 1,
-                "Height": 1
-            },
-            "When": {
+                "HasMod |contains=Lou.PretInt": false,
                 "HasFlag |contains={{ModID}}_Municipal_Open": true,
                 "FireSafety": true
             },

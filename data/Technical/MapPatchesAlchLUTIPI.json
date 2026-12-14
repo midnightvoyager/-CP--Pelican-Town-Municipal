@@ -1,0 +1,106 @@
+{
+    "Changes": [
+        {
+            "LogName": "Municipal Fire Safety Map Patch - Hospital",
+            "Action": "EditMap",
+            "Target": "Maps/Hospital",
+            "FromFile": "Assets/Maps/FireSafety-WallF.tmx",
+            "PatchMode": "Overlay",
+            "ToArea": {
+                "X": 3,
+                "Y": 11,
+                "Width": 1,
+                "Height": 2
+            },
+            "When": {
+                "Spiderbuttons.CMCT/Config: Morghoula.AlchemistryCP, HarveysClinic": false,
+                "Spiderbuttons.CMCT/Config: uglynt.town.interiors, Hospital Interior": false,
+                "Spiderbuttons.CMCT/Config: Lou.PretInt, Hospital Interior": false,
+                "HasFlag |contains={{ModID}}_Municipal_Open": true,
+                "FireSafety": true
+            },
+            "Priority": "Late + 1"
+        },
+        {
+            "LogName": "Municipal Fire Safety Map Patch - Hospital - Alchemistry",
+            "Action": "EditMap",
+            "Target": "Maps/Hospital",
+            "FromFile": "Assets/Maps/FireSafety-WallF.tmx",
+            "PatchMode": "Overlay",
+            "ToArea": {
+                "X": 4,
+                "Y": 12,
+                "Width": 1,
+                "Height": 2
+            },
+            "When": {
+                "Spiderbuttons.CMCT/Config: Morghoula.AlchemistryCP, HarveysClinic": true,
+                "Spiderbuttons.CMCT/Config: uglynt.town.interiors, Hospital Interior": false,
+                "Spiderbuttons.CMCT/Config: Lou.PretInt, Hospital Interior": false,
+                "HasFlag |contains={{ModID}}_Municipal_Open": true,
+                "FireSafety": true
+            },
+            "Priority": "Late + 1"
+        },
+        {
+            "LogName": "Municipal Fire Safety Map Patch - Hospital - LUTI",
+            "Action": "EditMap",
+            "Target": "Maps/Hospital",
+            "FromFile": "Assets/Maps/FireSafety-WallB2.tmx",
+            "PatchMode": "Overlay",
+            "ToArea": {
+                "X": 12,
+                "Y": 12,
+                "Width": 1,
+                "Height": 2
+            },
+            "MapTiles": [
+                {
+                    "Position": {
+                        "X": 12,
+                        "Y": 13
+                    },
+                    "Layer": "Buildings",
+                    "SetProperties": null
+                },
+                {
+                    "Position": {
+                        "X": 12,
+                        "Y": 12
+                    },
+                    "Layer": "Front",
+                    "Remove": true
+                }
+            ],
+            "When": {
+                "Spiderbuttons.CMCT/Config: Morghoula.AlchemistryCP, HarveysClinic": false,
+                "Spiderbuttons.CMCT/Config: uglynt.town.interiors, Hospital Interior": true,
+                "Spiderbuttons.CMCT/Config: Lou.PretInt, Hospital Interior": false,
+                "HasFlag |contains={{ModID}}_Municipal_Open": true,
+                "FireSafety": true
+            },
+            "Priority": "Late + 1"
+        },
+        {
+            "LogName": "Municipal Fire Safety Map Patch - Hospital - Prettier Interiors",
+            "Action": "EditMap",
+            "Target": "Maps/Hospital",
+            "FromFile": "Assets/Maps/FireSafety-WallB2.tmx",
+            "PatchMode": "Overlay",
+            "ToArea": {
+                "X": 15,
+                "Y": 12,
+                "Width": 1,
+                "Height": 2
+            },
+            "When": {
+                "Spiderbuttons.CMCT/Config: Morghoula.AlchemistryCP, HarveysClinic": false,
+                "Spiderbuttons.CMCT/Config: uglynt.town.interiors, Hospital Interior": false,
+                "Spiderbuttons.CMCT/Config: Lou.PretInt, Hospital Interior": true,
+                "HasFlag |contains={{ModID}}_Municipal_Open": true,
+                "FireSafety": true
+            },
+            "Priority": "Late + 1"
+        }
+    ]
+}
