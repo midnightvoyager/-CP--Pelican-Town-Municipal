@@ -727,7 +727,7 @@
         {
             "LogName": "Technical Includes",
             "Action": "Include",
-            "FromFile": "Data/Technical/MapPatches.json, Data/Technical/WorldMap.json, Data/Technical/Loadables.json, Data/Technical/LocationalMaps.json, Data/Technical/Strings.json, Data/Technical/Objects.json, Data/Technical/Mail.json, Data/Technical/Shop.json, Data/Technical/TempActors.json, Data/Technical/NPCGiftTaste.json, Data/Technical/TriggerActions.json, Data/Technical/Crops.json, Data/Technical/Quests.json"
+            "FromFile": "Data/Technical/MapPatches.json, Data/Technical/WorldMap.json, Data/Technical/Loadables.json, Data/Technical/LocationalMaps.json, Data/Technical/Strings.json, Data/Technical/Objects.json, Data/Technical/Mail.json, Data/Technical/Shop.json, Data/Technical/TempActors.json, Data/Technical/NPCGiftTaste.json, Data/Technical/TriggerActions.json, Data/Technical/Crops.json"
         },
         {
             "LogName": "Character Info",
@@ -832,6 +832,14 @@
             "FromFile": "Data/Technical/RivalHeartsWE.json",
             "When": {
                 "HasMod |contains=jenf1.wizardenhanced": "true",
+                "RivalHeartsRas": "true"
+            }
+        },
+        {
+            "LogName": "Wizard Rival Hearts Events and Quests",
+            "Action": "Include",
+            "FromFile": "Data/Characters/MV.Municipal_SheriffBill/EventsRivalHearts.json, Data/Technical/Quests.json",
+            "When": {
                 "RivalHeartsRas": "true"
             }
         },
@@ -1133,6 +1141,14 @@
             "FromFile": "Data/Characters/MV.Municipal_SheriffBill/DialogueOlderSam.json",
             "When": {
                 "HasMod |contains=Kantrip.OlderSam": true
+            }
+        },
+        {
+            "LogName": "Municipal Perfection Handbook Includes",
+            "Action": "Include",
+            "FromFile": "Data/Characters/MV.Municipal_SheriffBill/EventsPerfectionHandbook.json",
+            "When": {
+                "HasMod |contains=mushymato.PerfectionHandbook": true
             }
         }
     ]

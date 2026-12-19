@@ -1,0 +1,263 @@
+{
+    "Changes": [
+        {
+            "Action": "EditData",
+            "Target": "mushymato.PerfectionHandbook/EventDesc",
+            "Entries": {
+                "MV.Municipal_Intro": {
+                    "DisplayName": "{{i18n:MV.Municipal.PT.1.name}}",
+                    "Description": "{{i18n:MV.Municipal.PT.1.desc}}",
+                    "DescriptionSpoiler": "{{i18n:MV.Municipal.PT.1.spoiler}}"
+                }
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "mushymato.PerfectionHandbook/EventDesc",
+            "Entries": {
+                "MV.Municipal_GuildIntro": {
+                    "DisplayName": "{{i18n:MV.Municipal.PT.2.name}}",
+                    "Description": "{{i18n:MV.Municipal.PT.2.desc}}",
+                    "DescriptionSpoiler": "{{i18n:MV.Municipal.PT.2.spoiler}}"
+                }
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "mushymato.PerfectionHandbook/EventDesc",
+            "Entries": {
+                "MV.Municipal_WizardIntro": {
+                    "DisplayName": "{{i18n:MV.Municipal.PT.3M.name}}",
+                    "Description": "{{i18n:MV.Municipal.PT.3M.desc}}",
+                    "DescriptionSpoiler": "{{i18n:MV.Municipal.PT.3M.spoiler}}"
+                }
+            },
+            "When": {
+                "HasMod |contains=Nom0ri.RomRas, Sasara.Witch-Princess, Lineyakitty.WitchEdit, VWW.CP.FemaleWizard, misscoriel.razolyn, Ran.HarvestGoddess": false
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "mushymato.PerfectionHandbook/EventDesc",
+            "Entries": {
+                "MV.Municipal_WizardIntro": {
+                    "DisplayName": "{{i18n:MV.Municipal.PT.3F.name}}",
+                    "Description": "{{i18n:MV.Municipal.PT.3F.desc}}",
+                    "DescriptionSpoiler": "{{i18n:MV.Municipal.PT.3F.spoiler}}"
+                }
+            },
+            "When": {
+                "HasMod |contains=Nom0ri.RomRas, Sasara.Witch-Princess, Lineyakitty.WitchEdit, VWW.CP.FemaleWizard, misscoriel.razolyn, Ran.HarvestGoddess": true
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "mushymato.PerfectionHandbook/EventDesc",
+            "Entries": {
+                "MV.Municipal_MorrisFollowup": {
+                    "DisplayName": "{{i18n:MV.Municipal.PT.4.name}}",
+                    "Description": "{{i18n:MV.Municipal.PT.4.desc}}",
+                    "DescriptionSpoiler": "{{i18n:MV.Municipal.PT.4.spoiler}}"
+                }
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "mushymato.PerfectionHandbook/EventDesc",
+            "Entries": {
+                "MV.Municipal_SamLewisFollowup": {
+                    "DisplayName": "{{i18n:MV.Municipal.PT.5.name}}",
+                    "Description": "{{i18n:MV.Municipal.PT.5.desc}}",
+                    "DescriptionSpoiler": "{{i18n:MV.Municipal.PT.5.spoiler}}"
+                }
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "mushymato.PerfectionHandbook/EventDesc",
+            "Entries": {
+                "MV.Municipal_BillLinus": {
+                    "DisplayName": "{{i18n:MV.Municipal.PT.6.name}}",
+                    "Description": "{{i18n:MV.Municipal.PT.6.desc}}",
+                    "DescriptionSpoiler": "{{i18n:MV.Municipal.PT.6.spoiler}}"
+                }
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "mushymato.PerfectionHandbook/EventDesc",
+            "Entries": {
+                "MV.Municipal_BillSeb": {
+                    "DisplayName": "{{i18n:MV.Municipal.PT.7.name}}",
+                    "Description": "{{i18n:MV.Municipal.PT.7.desc}}",
+                    "DescriptionSpoiler": "{{i18n:MV.Municipal.PT.7.spoiler}}"
+                }
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "mushymato.PerfectionHandbook/EventDesc",
+            "Entries": {
+                "MV.Municipal_BillJojaClosed": {
+                    "DisplayName": "{{i18n:MV.Municipal.PT.8.name}}",
+                    "Description": "{{i18n:MV.Municipal.PT.8.desc}}",
+                    "DescriptionSpoiler": "{{i18n:MV.Municipal.PT.8.spoiler}}"
+                }
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "mushymato.PerfectionHandbook/EventDesc",
+            "Entries": {
+                "MV.Municipal_BillKrobus": {
+                    "DisplayName": "{{i18n:MV.Municipal.PT.9.name}}",
+                    "Description": "{{i18n:MV.Municipal.PT.9.desc}}",
+                    "DescriptionSpoiler": "{{i18n:MV.Municipal.PT.9.spoiler}}"
+                }
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "mushymato.PerfectionHandbook/EventDesc",
+            "Entries": {
+                "MV.Municipal_BillShane1": {
+                    "DisplayName": "{{i18n:MV.Municipal.PT.10.name}}",
+                    "Description": "{{i18n:MV.Municipal.PT.10.desc}}",
+                    "DescriptionSpoiler": "{{i18n:MV.Municipal.PT.10.spoiler}}"
+                }
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "mushymato.PerfectionHandbook/EventDesc",
+            "Entries": {
+                "MV.Municipal_BillShane2": {
+                    "DisplayName": "{{i18n:MV.Municipal.PT.11.name}}",
+                    "Description": "{{i18n:MV.Municipal.PT.11.desc}}",
+                    "DescriptionSpoiler": "{{i18n:MV.Municipal.PT.11.spoiler}}"
+                }
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "mushymato.PerfectionHandbook/EventDesc",
+            "Entries": {
+                "MV.Municipal_BillPam": {
+                    "DisplayName": "{{i18n:MV.Municipal.PT.12.name}}",
+                    "Description": "{{i18n:MV.Municipal.PT.12.desc}}",
+                    "DescriptionSpoiler": "{{i18n:MV.Municipal.PT.12.spoiler}}"
+                }
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "mushymato.PerfectionHandbook/EventDesc",
+            "Entries": {
+                "MV.Municipal_Bill2Heart": {
+                    "DisplayName": "{{i18n:MV.Municipal.PT.13.name}}",
+                    "Description": "{{i18n:MV.Municipal.PT.13.desc}}",
+                    "DescriptionSpoiler": "{{i18n:MV.Municipal.PT.13.spoiler}}"
+                }
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "mushymato.PerfectionHandbook/EventDesc",
+            "Entries": {
+                "MV.Municipal_Bill4Heart": {
+                    "DisplayName": "{{i18n:MV.Municipal.PT.14.name}}",
+                    "Description": "{{i18n:MV.Municipal.PT.14.desc}}",
+                    "DescriptionSpoiler": "{{i18n:MV.Municipal.PT.14.spoiler}}"
+                }
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "mushymato.PerfectionHandbook/EventDesc",
+            "Entries": {
+                "MV.Municipal_Bill6Heart": {
+                    "DisplayName": "{{i18n:MV.Municipal.PT.15.name}}",
+                    "Description": "{{i18n:MV.Municipal.PT.15.desc}}",
+                    "DescriptionSpoiler": "{{i18n:MV.Municipal.PT.15.spoiler}}"
+                }
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "mushymato.PerfectionHandbook/EventDesc",
+            "Entries": {
+                "MV.Municipal_Bill8Heart": {
+                    "DisplayName": "{{i18n:MV.Municipal.PT.16.name}}",
+                    "Description": "{{i18n:MV.Municipal.PT.16.desc}}",
+                    "DescriptionSpoiler": "{{i18n:MV.Municipal.PT.16.spoiler}}"
+                }
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "mushymato.PerfectionHandbook/EventDesc",
+            "Entries": {
+                "MV.Municipal_Bill10Heart": {
+                    "DisplayName": "{{i18n:MV.Municipal.PT.17.name}}",
+                    "Description": "{{i18n:MV.Municipal.PT.17.desc}}",
+                    "DescriptionSpoiler": "{{i18n:MV.Municipal.PT.17.spoiler}}"
+                }
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "mushymato.PerfectionHandbook/EventDesc",
+            "Entries": {
+                "MV.Municipal_BillRivalHeartsEvent": {
+                    "DisplayName": "{{i18n:MV.Municipal.PT.18.name}}",
+                    "Description": "{{i18n:MV.Municipal.PT.18.desc}}",
+                    "DescriptionSpoiler": "{{i18n:MV.Municipal.PT.18.spoiler}}"
+                }
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "mushymato.PerfectionHandbook/EventDesc",
+            "Entries": {
+                "MV.Municipal_BillRasDate1": {
+                    "DisplayName": "{{i18n:MV.Municipal.PT.19.name}}",
+                    "Description": "{{i18n:MV.Municipal.PT.19.desc}}",
+                    "DescriptionSpoiler": "{{i18n:MV.Municipal.PT.19.spoiler}}"
+                }
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "mushymato.PerfectionHandbook/EventDesc",
+            "Entries": {
+                "MV.Municipal_BillRasDate2": {
+                    "DisplayName": "{{i18n:MV.Municipal.PT.20.name}}",
+                    "Description": "{{i18n:MV.Municipal.PT.20.desc}}",
+                    "DescriptionSpoiler": "{{i18n:MV.Municipal.PT.20.spoiler}}"
+                }
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "mushymato.PerfectionHandbook/EventDesc",
+            "Entries": {
+                "MV.Municipal_BillRasDate3": {
+                    "DisplayName": "{{i18n:MV.Municipal.PT.21.name}}",
+                    "Description": "{{i18n:MV.Municipal.PT.21.desc}}",
+                    "DescriptionSpoiler": "{{i18n:MV.Municipal.PT.21.spoiler}}"
+                }
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "mushymato.PerfectionHandbook/EventDesc",
+            "Entries": {
+                "MV.Municipal_BillRasDate4": {
+                    "DisplayName": "{{i18n:MV.Municipal.PT.22.name}}",
+                    "Description": "{{i18n:MV.Municipal.PT.22.desc}}",
+                    "DescriptionSpoiler": "{{i18n:MV.Municipal.PT.22.spoiler}}"
+                }
+            }
+        }
+    ]
+}
